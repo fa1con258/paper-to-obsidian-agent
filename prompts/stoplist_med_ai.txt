@@ -1,0 +1,28 @@
+Deep Learning
+Machine Learning
+Artificial Intelligence
+CNN
+Convolutional Neural Network
+Transformer
+Attention
+Self-Attention
+Python
+PyTorch
+TensorFlow
+Experiment
+Dataset
+Model
+Method
+Framework
+Image
+Medical Image
+Segmentation
+Classification
+Detection
+Training
+Testing
+Validation
+Performance
+Accuracy
+Loss Function
+Optimizer
